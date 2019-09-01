@@ -9,6 +9,6 @@ Microcontroller is the STC15W4K32S4, based on a 8051 CPU, runs at 35 MHz and has
 
 * Product page: [https://www.stcmicro.com/STC/STC15W4K32S4.html]
 * Datasheet: [https://github.com/OpenSource-EBike-firmware/Bafang_BBS02_BBSHB/raw/master/STC15W4K32S4-en.pdf STC15W4K32S4-en.pdf]
-* 
+* Available free OpenSource SDDC compiler and flasher stcgal, as also working firmware with makefile, see here: [https://github.com/YaoFei509/stc_diyclock]
 * There is a cheap 3€ development board available on Aliexpress, search for "system board IAP15W4K58S4 core board STC15W4K56S4"
 
