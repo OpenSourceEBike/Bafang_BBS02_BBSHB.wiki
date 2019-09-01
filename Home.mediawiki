@@ -1,7 +1,13 @@
-= BBSHD =
+__TOC__
+
+= BBSHD motor controller =
 
 Motor controller (unpotted):<br>
 [[https://github.com/OpenSource-EBike-firmware/Bafang_BBS02_BBSHB/blob/master/BBSHD unpotted Display Power Line.jpg]]
+
+This motor controller hardware seems very similar to the TSDZ2 one, except that it has not the torque sensor part. There are power resistors to read the battery current and the microcontroller can control the 6 PWM channels that controls the power mosfets. Also there are the 3 motor hall sensors connections.
+
+Since the microcontroller has only 32 kbytes of flash memory and the hardware is similar to the TSDZ2, the firmware for Bafang could be mostly based on our OpenSource firmware for TSDZ2 that implements FOC motor control. This would also mean that this Bafang motor would support the displays 850C color and SW102 Bluetooth, also running our OpenSource firmware.
 
 == Microcontroller ==
 
@@ -11,4 +17,14 @@ Microcontroller is the STC15W4K32S4, based on a 8051 CPU, runs at 35 MHz and has
 * Datasheet: [https://github.com/OpenSource-EBike-firmware/Bafang_BBS02_BBSHB/raw/master/STC15W4K32S4-en.pdf STC15W4K32S4-en.pdf]
 * Available free OpenSource SDDC compiler and flasher stcgal, as also working firmware with makefile, see here: [https://github.com/YaoFei509/stc_diyclock]
 * There is a cheap 3€ development board available on Aliexpress, search for "system board IAP15W4K58S4 core board STC15W4K56S4"
+
+= BBS02 motor controller =
+
+This motor controller seems similar to BSSHD motor controller. Probably the firmware would be the same with minor differences.
+
+= DIY torque sensor =
+
+Bafang DIY motors miss a torque sensor. Maybe a torque sensor could be added to the pedal cranks like this:
+* [https://www.youtube.com/watch?v=8HEusS3cRNQ Youtube: V3 Power Meter - Introduction to the Build] and [http://keithhack.blogspot.com/2013/01/v3power-meterthe-complete-how-to.html V3–Power Meter–The Complete How To]
+* [https://www.youtube.com/watch?time_continue=3&v=ZZnG135o4ZQ Youtube: https://www.youtube.com/watch?v=ZZnG135o4ZQ] and [https://hackaday.io/project/10530-espeedo-an-esp8266-bicycle-power-sensor ESPeedo an ESP8266 Bicycle "Power" Sensor]
 
