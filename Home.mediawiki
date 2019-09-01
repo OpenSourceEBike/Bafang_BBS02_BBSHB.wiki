@@ -29,6 +29,6 @@ This motor controller seems similar to BSSHD motor controller. Probably the firm
 = DIY torque sensor =
 
 Bafang DIY motors miss a torque sensor. Maybe a torque sensor could be added to the pedal cranks like this:
-* [https://www.youtube.com/watch?v=8HEusS3cRNQ Youtube: V3 Power Meter - Introduction to the Build] and [http://keithhack.blogspot.com/2013/01/v3power-meterthe-complete-how-to.html V3–Power Meter–The Complete How To]
-* [https://www.youtube.com/watch?time_continue=3&v=ZZnG135o4ZQ Youtube: https://www.youtube.com/watch?v=ZZnG135o4ZQ] and [https://hackaday.io/project/10530-espeedo-an-esp8266-bicycle-power-sensor ESPeedo an ESP8266 Bicycle "Power" Sensor]
+* [https://www.youtube.com/watch?v=8HEusS3cRNQ V3 Power Meter - Introduction to the Build], [https://www.youtube.com/watch?v=vtrGUbX6reY V3 Power Meter - Install Strain Gauges] and [http://keithhack.blogspot.com/2013/01/v3power-meterthe-complete-how-to.html V3–Power Meter–The Complete How To]
+* [https://www.youtube.com/watch?time_continue=3&v=ZZnG135o4ZQ ESPeedo Power Meter (Bicycle) using ESP8266 & 4 Strain guages & HX711 instrumentation Amplifier] and [https://hackaday.io/project/10530-espeedo-an-esp8266-bicycle-power-sensor ESPeedo an ESP8266 Bicycle "Power" Sensor]
 
