@@ -9,6 +9,10 @@ This motor controller hardware seems very similar to the TSDZ2 one, except that 
 
 Since the microcontroller has only 32 kbytes of flash memory and the hardware is similar to the TSDZ2, the firmware for Bafang could be mostly based on our OpenSource firmware for TSDZ2 that implements FOC motor control. This would also mean that this Bafang motor would support the displays 850C color and SW102 Bluetooth, also running our OpenSource firmware.
 
+[https://endless-sphere.com/forums/viewtopic.php?f=28&t=100064 Original firmware is available here].
+
+[https://endless-sphere.com/forums/viewtopic.php?f=30&t=102142&p=1493456#p1493456 Forum message on endless-sphere forum].
+
 == Microcontroller ==
 
 Microcontroller is the STC15W4K32S4, based on a 8051 CPU, runs at 35 MHz and has 32 kbytes of flash memory.
