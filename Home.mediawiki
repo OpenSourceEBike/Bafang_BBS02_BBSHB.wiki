@@ -11,7 +11,7 @@ Since the microcontroller has only 32 kbytes of flash memory and the hardware is
 
 [https://endless-sphere.com/forums/viewtopic.php?f=28&t=100064 Original firmware is available here].
 
-[https://endless-sphere.com/forums/viewtopic.php?f=30&t=102142&p=1493456#p1493456 Forum message on endless-sphere forum].
+[https://endless-sphere.com/forums/viewtopic.php?f=28&t=102148 Forum message on endless-sphere forum].
 
 == Microcontroller ==
 
