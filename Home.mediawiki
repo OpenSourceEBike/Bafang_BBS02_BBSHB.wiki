@@ -22,6 +22,12 @@ Microcontroller is the STC15W4K32S4, based on a 8051 CPU, runs at 35 MHz and has
 * Available free OpenSource SDDC compiler and flasher stcgal, as also working firmware with makefile, see here: [https://github.com/YaoFei509/stc_diyclock]
 * There is a cheap 3€ development board available on Aliexpress, search for "system board IAP15W4K58S4 core board STC15W4K56S4"
 
+== Mosfets driver ==
+
+[https://www.onsemi.com/products/discretes-drivers/gate-drivers/fan7388 OnSemi FAN7388]
+
+FAN7388: 625V, 3.3/5V input logic compatible, 0.65/0.35A sink/source current, 3-Phase Half-Bridge Gate-Drive IC.
+
 = BBS02 motor controller =
 
 This motor controller seems similar to BSSHD motor controller. Probably the firmware would be the same with minor differences.
