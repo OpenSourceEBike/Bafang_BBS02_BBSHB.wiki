@@ -1,5 +1,14 @@
 __TOC__
 
+NOTE: this motor controllers seems to have 2 microcontrollers, one probably to deal with the display only and run the ebike logic and other specific to control the motor. There are no developing tools for the one that controls the motor so no possible to develop firmware.
+
+I think this is a chinese clone of the Renesas (formerly NEC) D79F9211, sometimes branded as a X8M06, well known from the old KU63 controllers. 44 Pin LQFP package.
+
+https://github.com/stancecoke/Parameter-Setting-Tool-for-EBike-Controller/blob/master/related-documents/UPD79F9211-NEC.pdf
+
+There is no cheap programmer available for this processor. I tried to build one on my own some month ago, but I stopped that project.
+https://github.com/stancecoke/Parameter-Setting-Tool-for-EBike-Controller
+
 = BBSHD motor controller =
 
 Motor controller (unpotted):<br>
