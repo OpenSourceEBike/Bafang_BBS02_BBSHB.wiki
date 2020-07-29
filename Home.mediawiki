@@ -1,5 +1,7 @@
 __TOC__
 
+'''WARNING: as there are not development tools for the microcontroller D79F921/X8M06, it is impossible to develop the firmware.'''
+
 NOTE: this motor controllers seems to have 2 microcontrollers, one probably to deal with the display only and run the ebike logic and other specific to control the motor. There are no developing tools for the one that controls the motor so no possible to develop firmware.
 
 I think this is a chinese clone of the Renesas (formerly NEC) D79F9211, sometimes branded as a X8M06, well known from the old KU63 controllers. 44 Pin LQFP package.
