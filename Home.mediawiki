@@ -1,5 +1,11 @@
 __TOC__
 
+
+'''See BBSHD Open Source Firmware:''' https://github.com/danielnilsson9/bbshd-fw
+
+
+-------------------------------------------------------------------------------------
+
 '''WARNING: as there are not development tools for the microcontroller D79F921/X8M06, it is impossible to develop the firmware.'''
 
 NOTE: this motor controllers seems to have 2 microcontrollers, one probably to deal with the display only and run the ebike logic and other specific to control the motor. There are no developing tools for the one that controls the motor so no possible to develop firmware.
